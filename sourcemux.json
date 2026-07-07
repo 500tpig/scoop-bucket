@@ -1,13 +1,13 @@
 {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/500tpig/sourcemux-go/releases/download/v0.2.1/sourcemux_0.2.1_windows_amd64.zip",
+            "url": "https://github.com/500tpig/sourcemux-go/releases/download/v0.3.0/sourcemux_0.3.0_windows_amd64.zip",
             "bin": [
                 "grok-search.exe",
                 "sourcemux.exe"
             ],
-            "hash": "7f8debbe656bbcec256c961b49dca0e30fd0a88e1a62ce68451329202fff8ca9"
+            "hash": "ea50377ff643f9dc9f8f4830b0409c87028c1064ecf4d651968d62ed3c748557"
         }
     },
     "homepage": "https://github.com/500tpig/sourcemux-go",
